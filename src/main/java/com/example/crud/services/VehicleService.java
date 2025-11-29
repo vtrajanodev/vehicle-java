@@ -48,5 +48,9 @@ public class VehicleService {
 
     return VehicleResponseDTO.fromEntity(updatedVehicle);
   }
+
+  public void delete(Long id) {
+    repository.deleteById(id);
+  }
 }
 

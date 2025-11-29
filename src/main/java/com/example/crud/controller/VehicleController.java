@@ -37,4 +37,13 @@ public class VehicleController {
   public ResponseEntity<VehicleResponseDTO> update(@PathVariable Long id, @RequestBody VehicleRequestDTO vehicle) {
     return ResponseEntity.ok(vehicleService.update(id, vehicle));
   }
+
+  @DeleteMapping("/{id}")
+  public ResponseEntity<List<VehicleResponseDTO>> delete(@PathVariable Long id) {
+    vehicleService.delete(id);
+
+    List<VehicleResponseDTO> vehicles = vehicleService.findAll();
+
+    return ResponseEntity.ok(vehicles);
+  }
 }
