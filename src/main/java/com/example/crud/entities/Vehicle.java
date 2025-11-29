@@ -16,8 +16,6 @@ public class Vehicle {
     @Column(name = "vehicle_year")
     private int year;
 
-    public Vehicle() {}
-
     public Vehicle(String brand, String model, int year) {
         this.brand = brand;
         this.model = model;
