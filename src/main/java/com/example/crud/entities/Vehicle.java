@@ -13,6 +13,7 @@ public class Vehicle {
 
     private String brand;
     private String model;
+    @Column(name = "vehicle_year")
     private int year;
 
     public Vehicle() {}
